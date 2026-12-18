@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | TripNest Kerala</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+    <nav class="bg-white shadow-sm px-6 py-4">
+        <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-4">
+            <a href="home.html" class="text-2xl font-bold text-blue-950">TripNest <span class="text-blue-600">Kerala</span></a>
+            <div class="flex flex-wrap gap-5 text-sm font-medium">
+                <a href="home.html" class="hover:text-blue-700">Home</a><a href="stays.html" class="hover:text-blue-700">Explore Stays</a><a href="packs.html" class="hover:text-blue-700"> Packs</a><a href="about.html" class="hover:text-blue-700">About Us</a><a href="help.html" class="hover:text-blue-700">Help &amp; FAQ</a>
+            </div>
+        </div>
+    </nav>
+    <header class="bg-blue-950 text-white text-center px-6 py-16">
+        <h1 class="text-4xl font-bold mb-3">Contact Us</h1>
+        <p class="text-blue-100">We would be happy to hear from you.</p>
+    </header>
+    <main class="max-w-6xl mx-auto px-6 py-12 grid lg:grid-cols-5 gap-8">
+        <section class="lg:col-span-2 bg-white rounded-2xl shadow-sm p-7">
+            <h2 class="text-2xl font-bold text-blue-950 mb-6">Get in Touch</h2>
+            <div class="space-y-6">
+                <div><p class="text-sm text-gray-500">Email</p>
+                    <p class="font-semibold text-blue-800">support@tripnestkerala.com</p>
+                </div>
+                <div><p class="text-sm text-gray-500">Phone</p>
+                    <p class="font-semibold text-blue-800">+91 98765 43210</p></div>
+                <div><p class="text-sm text-gray-500">Location</p>
+                    <p class="font-semibold text-blue-800">Kerala, India</p></div>
+            </div>
+            
+        </section>
+        <section class="lg:col-span-3 bg-white rounded-2xl shadow-sm p-7">
+            <h2 class="text-2xl font-bold text-blue-950 mb-2">Send Us a Message</h2>
+            <p class="text-gray-500 text-sm mb-6">Fill in the form and our support team can follow up.</p>
+            <form action="contact.html" method="get" class="grid sm:grid-cols-2 gap-5">
+                <div>
+                    <label for="name" class="block text-sm font-semibold mb-2">Full Name</label>
+                    <input id="name" name="name" type="text" required placeholder="Your name" class="w-full border border-gray-300 rounded-lg p-3"></div>
+                <div>
+                    <label for="email" class="block text-sm font-semibold mb-2">Email Address</label>
+                    <input id="email" name="email" type="email" required placeholder="you@example.com" class="w-full border border-gray-300 rounded-lg p-3">
+                </div>
+                <div class="sm:col-span-2">
+                    <label for="subject" class="block text-sm font-semibold mb-2">Subject</label>
+                    <input id="subject" name="subject" type="text" required placeholder="How can we help?" class="w-full border border-gray-300 rounded-lg p-3">
+                </div>
+                <div class="sm:col-span-2">
+                    <label for="message" class="block text-sm font-semibold mb-2">Message</label>
+                    <textarea id="message" name="message" rows="5" required placeholder="Write your message..." class="w-full border border-gray-300 rounded-lg p-3"></textarea>
+                </div>
+                <button type="submit" class="sm:col-span-2 bg-blue-700 text-white rounded-xl py-3 font-semibold hover:bg-blue-800">Submit Message</button>
+            </form>
+            
+        </section>
+    </main>
+    <footer class="bg-blue-950 text-blue-100 px-6 py-7 text-center">
+        <div class="flex flex-wrap justify-center gap-6 text-sm mb-4">
+            <a href="home.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="help.html">Help &amp; FAQ</a>
+            <a href="privacy-policy.html">Privacy Policy</a>
+        </div>
+        <p class="text-sm">© 2026 TripNest Kerala. All rights reserved.</p>
+    </footer>
+</body>
+</html>

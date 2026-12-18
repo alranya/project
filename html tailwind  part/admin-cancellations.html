@@ -1,0 +1,282 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Cancellations | TripNest Kerala</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-gray-100">
+
+    <div class="flex min-h-screen">
+
+      
+        <aside class="w-64 bg-blue-950 text-white p-6 hidden md:block">
+
+            <h1 class="text-2xl font-bold mb-10">
+                TripNest <span class="text-blue-400">Kerala</span>
+            </h1>
+
+            <nav class="space-y-3">
+
+                <a href="admin-dashboard.html"
+                   class="block px-4 py-3 rounded-lg hover:bg-blue-800">
+                    Dashboard
+                </a>
+
+                <a href="admin-bookings.html"
+                   class="block px-4 py-3 rounded-lg hover:bg-blue-800">
+                    Manage Bookings
+                </a>
+
+                <a href="admin-cancellations.html"
+                   class="block bg-blue-800 px-4 py-3 rounded-lg">
+                    Manage Cancellations
+                </a>
+
+                <a href="admin-stays.html"
+                   class="block px-4 py-3 rounded-lg hover:bg-blue-800">
+                    Manage Stays
+                </a>
+
+                <a href="admin-users.html"
+                   class="block px-4 py-3 rounded-lg hover:bg-blue-800">
+                    Manage Users
+                </a>
+
+                
+                <a href="admin-support.html"
+                   class="block px-4 py-3 rounded-lg hover:bg-blue-800">
+                    Manage Support
+                </a>
+
+<a href="home.html"
+                   class="block px-4 py-3 rounded-lg hover:bg-blue-800">
+                    View Website
+                </a>
+
+                <a href="admin-login.html"
+                   class="block px-4 py-3 rounded-lg hover:bg-red-700 mt-10">
+                    Logout
+                </a>
+
+            </nav>
+
+        </aside>
+
+      
+        <main class="flex-1 p-6 md:p-10">
+
+            <div class="mb-8">
+
+                <h2 class="text-3xl font-bold text-blue-950">
+                    Manage Cancellations
+                </h2>
+
+                <p class="text-gray-500 mt-2">
+                    Review and manage customer cancellation requests.
+                </p>
+
+            </div>
+
+        
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-8">
+
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <p class="text-gray-500">Total Requests</p>
+                    <h3 class="text-3xl font-bold text-blue-950 mt-2">24</h3>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <p class="text-gray-500">Pending Requests</p>
+                    <h3 class="text-3xl font-bold text-yellow-600 mt-2">8</h3>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <p class="text-gray-500">Approved Requests</p>
+                    <h3 class="text-3xl font-bold text-green-600 mt-2">12</h3>
+                </div>
+
+            </div>
+
+         
+            <div class="bg-white p-5 rounded-xl shadow-sm mb-6">
+
+                <div class="flex flex-col md:flex-row gap-4">
+
+                    <input
+                        type="text"
+                        placeholder="Search booking ID or customer..."
+                        class="flex-1 border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500">
+
+                    <select class="border border-gray-300 rounded-lg px-4 py-3">
+                        <option>All Requests</option>
+                        <option>Pending</option>
+                        <option>Approved</option>
+                        <option>Rejected</option>
+                    </select>
+
+                    <button class="bg-blue-700 text-white px-6 py-3 rounded-lg hover:bg-blue-800">
+                        Search
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="bg-white p-6 rounded-xl shadow-sm">
+
+                <h3 class="text-xl font-bold text-blue-950 mb-6">
+                    Cancellation Requests
+                </h3>
+
+                <div class="overflow-x-auto">
+
+                    <table class="w-full text-left min-w-[1000px]">
+
+                        <thead>
+                            <tr class="border-b text-gray-500 text-sm">
+                                <th class="py-4">Booking ID</th>
+                                <th class="py-4">Customer</th>
+                                <th class="py-4">Property</th>
+                                <th class="py-4">Reason</th>
+                                <th class="py-4">Cancellation</th>
+                                <th class="py-4">Refund</th>
+                                <th class="py-4">Action</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr class="border-b">
+
+                                <td class="py-5">#TN101</td>
+                                <td class="py-5">Arun Kumar</td>
+                                <td class="py-5">Mist Valley Cottage</td>
+                                <td class="py-5">Change in plans</td>
+
+                                <td class="py-5">
+                                    <span class="bg-yellow-100 text-yellow-700 px-3 py-1 rounded-full text-sm">
+                                        Pending
+                                    </span>
+                                </td>
+
+                                <td class="py-5">
+                                    <span class="bg-gray-100 text-gray-600 px-3 py-1 rounded-full text-sm">
+                                        Not Processed
+                                    </span>
+                                </td>
+
+                                <td class="py-5 space-x-2">
+                                    <button class="bg-green-600 text-white px-3 py-2 rounded-lg text-sm">
+                                        Approve
+                                    </button>
+
+                                    <button class="bg-red-600 text-white px-3 py-2 rounded-lg text-sm">
+                                        Reject
+                                    </button>
+                                </td>
+
+                            </tr>
+
+                            <tr class="border-b">
+
+                                <td class="py-5">#TN102</td>
+                                <td class="py-5">Anjali Nair</td>
+                                <td class="py-5">Backwater Retreat</td>
+                                <td class="py-5">Personal reasons</td>
+
+                                <td class="py-5">
+                                    <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm">
+                                        Approved
+                                    </span>
+                                </td>
+
+                                <td class="py-5">
+                                    <span class="bg-yellow-100 text-yellow-700 px-3 py-1 rounded-full text-sm">
+                                        Pending
+                                    </span>
+                                </td>
+
+                                <td class="py-5">
+                                    <span class="text-gray-400 text-sm">
+                                        Reviewed
+                                    </span>
+                                </td>
+
+                            </tr>
+
+                            <tr class="border-b">
+
+                                <td class="py-5">#TN103</td>
+                                <td class="py-5">Rahul Das</td>
+                                <td class="py-5">Hill View Resort</td>
+                                <td class="py-5">Found another stay</td>
+
+                                <td class="py-5">
+                                    <span class="bg-red-100 text-red-700 px-3 py-1 rounded-full text-sm">
+                                        Rejected
+                                    </span>
+                                </td>
+
+                                <td class="py-5">
+                                    <span class="bg-gray-100 text-gray-600 px-3 py-1 rounded-full text-sm">
+                                        Not Applicable
+                                    </span>
+                                </td>
+
+                                <td class="py-5">
+                                    <span class="text-gray-400 text-sm">
+                                        Reviewed
+                                    </span>
+                                </td>
+
+                            </tr>
+
+                            <tr>
+
+                                <td class="py-5">#TN104</td>
+                                <td class="py-5">Meera Joseph</td>
+                                <td class="py-5">Forest Escape</td>
+                                <td class="py-5">Financial reasons</td>
+
+                                <td class="py-5">
+                                    <span class="bg-yellow-100 text-yellow-700 px-3 py-1 rounded-full text-sm">
+                                        Pending
+                                    </span>
+                                </td>
+
+                                <td class="py-5">
+                                    <span class="bg-gray-100 text-gray-600 px-3 py-1 rounded-full text-sm">
+                                        Not Processed
+                                    </span>
+                                </td>
+
+                                <td class="py-5 space-x-2">
+                                    <button class="bg-green-600 text-white px-3 py-2 rounded-lg text-sm">
+                                        Approve
+                                    </button>
+
+                                    <button class="bg-red-600 text-white px-3 py-2 rounded-lg text-sm">
+                                        Reject
+                                    </button>
+                                </td>
+
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </main>
+
+    </div>
+
+</body>
+</html>

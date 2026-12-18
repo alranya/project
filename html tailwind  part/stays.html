@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Stays - TripNest</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-gray-50">
+
+<nav class="bg-white shadow sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+        <a href="home.html" class="text-2xl font-bold text-blue-950">TripNest</a>
+        <div class="hidden md:flex gap-8">
+            <a href="home.html">Home</a>
+            <a href="stays.html" class="text-blue-700 font-bold">Explore Stays</a>
+            <a href="packs.html">Packs</a>
+        </div>
+        <a href="account.html" class="bg-blue-950 text-white px-5 py-2 rounded-full">My Account</a>
+    </div>
+</nav>
+
+    
+    <div class="bg-blue-50 border-b border-blue-100">
+        <div class="max-w-7xl mx-auto px-6 py-2 flex flex-wrap justify-end gap-x-6 gap-y-2 text-sm">
+            <a href="about.html" class="text-blue-800 hover:text-blue-950 font-medium">About Us</a>
+            <a href="contact.html" class="text-blue-800 hover:text-blue-950 font-medium">Contact Us</a>
+            <a href="help.html" class="text-blue-800 hover:text-blue-950 font-medium">Help &amp; FAQ</a>
+        </div>
+    </div>
+
+
+<section class="max-w-7xl mx-auto px-6 py-12">
+    <p class="text-blue-600 font-semibold">Find your place</p>
+    <h1 class="text-4xl font-bold text-blue-950 mt-2">Explore Stays in Kerala</h1>
+    <p class="text-gray-500 mt-3">Find the perfect accommodation for your trip.</p>
+
+    <div class="grid lg:grid-cols-4 gap-8 mt-10">
+
+        
+        <aside class="bg-white p-6 rounded-2xl shadow h-fit">
+            <h2 class="text-xl font-bold mb-6">Filters</h2>
+
+            <label class="font-semibold">Destination</label>
+            <select class="w-full border p-3 rounded-lg mt-2 mb-6">
+                <option>All Kerala</option>
+                <option>Munnar</option>
+                <option>Wayanad</option>
+                <option>Alappuzha</option>
+                <option>Varkala</option>
+                <option>Kochi</option>
+            </select>
+
+            <h3 class="font-semibold mb-3">Stay Type</h3>
+            <div class="space-y-3 text-gray-600 mb-6">
+                <label class="block"><input type="checkbox"> Homestay</label>
+                <label class="block"><input type="checkbox"> Cottage</label>
+                <label class="block"><input type="checkbox"> Resort</label>
+                <label class="block"><input type="checkbox"> Hotel</label>
+            </div>
+
+            <h3 class="font-semibold">Price Range</h3>
+            <input type="range" class="w-full mt-4">
+
+            <button class="w-full bg-blue-950 text-white py-3 rounded-lg mt-6">
+                Apply Filters
+            </button>
+        </aside>
+
+      
+        <div class="lg:col-span-3">
+            <div class="flex justify-between items-center mb-6">
+                <p class="text-gray-500">Showing 6 stays</p>
+                <select class="border rounded-lg p-2">
+                    <option>Recommended</option>
+                    <option>Price: Low to High</option>
+                    <option>Top Rated</option>
+                </select>
+            </div>
+
+            <div class="grid md:grid-cols-2 xl:grid-cols-3 gap-6">
+
+                <div class="bg-white rounded-2xl shadow overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8"
+                         class="h-48 w-full object-cover">
+                    <div class="p-5">
+                        <p class="text-blue-600 text-sm">Munnar</p>
+                        <h3 class="font-bold text-xl mt-2">Mist Valley Cottage</h3>
+                        <p class="text-gray-500 text-sm mt-2">★ 4.8 · Mountain View</p>
+                        <div class="flex justify-between items-center mt-5">
+                            <p class="font-bold text-lg">₹3,200/night</p>
+                            <a href="details.html" class="bg-blue-700 text-white px-4 py-2 rounded-lg">View</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85"
+                         class="h-48 w-full object-cover">
+                    <div class="p-5">
+                        <p class="text-blue-600 text-sm">Alappuzha</p>
+                        <h3 class="font-bold text-xl mt-2">Backwater Nest</h3>
+                        <p class="text-gray-500 text-sm mt-2">★ 4.7 · Waterfront</p>
+                        <div class="flex justify-between items-center mt-5">
+                            <p class="font-bold text-lg">₹2,800/night</p>
+                            <a href="details.html" class="bg-blue-700 text-white px-4 py-2 rounded-lg">View</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1445019980597-93fa8acb246c"
+                         class="h-48 w-full object-cover">
+                    <div class="p-5">
+                        <p class="text-blue-600 text-sm">Wayanad</p>
+                        <h3 class="font-bold text-xl mt-2">Forest Edge Retreat</h3>
+                        <p class="text-gray-500 text-sm mt-2">★ 4.9 · Nature Stay</p>
+                        <div class="flex justify-between items-center mt-5">
+                            <p class="font-bold text-lg">₹4,100/night</p>
+                            <a href="details.html" class="bg-blue-700 text-white px-4 py-2 rounded-lg">View</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1499793983690-e29da59ef1c2"
+                         class="h-48 w-full object-cover">
+                    <div class="p-5">
+                        <p class="text-blue-600 text-sm">Varkala</p>
+                        <h3 class="font-bold text-xl mt-2">Cliffside Haven</h3>
+                        <p class="text-gray-500 text-sm mt-2">★ 4.8 · Sea View</p>
+                        <div class="flex justify-between items-center mt-5">
+                            <p class="font-bold text-lg">₹3,600/night</p>
+                            <a href="details.html" class="bg-blue-700 text-white px-4 py-2 rounded-lg">View</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32"
+                         class="h-48 w-full object-cover">
+                    <div class="p-5">
+                        <p class="text-blue-600 text-sm">Kochi</p>
+                        <h3 class="font-bold text-xl mt-2">City Garden Stay</h3>
+                        <p class="text-gray-500 text-sm mt-2">★ 4.6 · City Stay</p>
+                        <div class="flex justify-between items-center mt-5">
+                            <p class="font-bold text-lg">₹2,400/night</p>
+                            <a href="details.html" class="bg-blue-700 text-white px-4 py-2 rounded-lg">View</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739"
+                         class="h-48 w-full object-cover">
+                    <div class="p-5">
+                        <p class="text-blue-600 text-sm">Thekkady</p>
+                        <h3 class="font-bold text-xl mt-2">Spice Grove Resort</h3>
+                        <p class="text-gray-500 text-sm mt-2">★ 4.7 · Resort</p>
+                        <div class="flex justify-between items-center mt-5">
+                            <p class="font-bold text-lg">₹3,900/night</p>
+                            <a href="details.html" class="bg-blue-700 text-white px-4 py-2 rounded-lg">View</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="bg-blue-950 text-white text-center py-8">
+    <p>© 2026 TripNest Kerala</p>
+</footer>
+
+
+    <div class=" bg-blue-950 text-blue-100 px-6 py-5">
+        <div class="max-w-7xl mx-auto flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm">
+            <a href="home.html" class="hover:text-white">Home</a>
+            <a href="about.html" class="hover:text-white">About Us</a>
+            <a href="contact.html" class="hover:text-white">Contact Us</a>
+            <a href="help.html" class="hover:text-white">Help &amp; FAQ</a>
+            <a href="privacy-policy.html" class="hover:text-white">Privacy Policy</a>
+        </div>
+    </div>
+
+</body>
+</html>

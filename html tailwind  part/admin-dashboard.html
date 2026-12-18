@@ -1,0 +1,225 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | TripNest Kerala</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-gray-100">
+
+    <div class="flex min-h-screen">
+
+        <aside class="w-64 bg-blue-950 text-white p-6 hidden md:block">
+
+            <h1 class="text-2xl font-bold mb-10">
+                TripNest <span class="text-blue-400">Kerala</span>
+            </h1>
+
+            <p class="text-gray-400 text-xs  mb-4">ADMIN MENU</p>
+
+            <nav class="space-y-3">
+
+                <a href="admin-dashboard.html"
+                   class="block bg-blue-800 px-4 py-3 rounded-lg">
+                    Dashboard
+                </a>
+
+                <a href="admin-bookings.html"
+                   class="block px-4 py-3 rounded-lg hover:bg-blue-800">
+                    Manage Bookings
+                </a>
+
+                <a href="admin-cancellations.html"
+                   class="block px-4 py-3 rounded-lg hover:bg-blue-800">
+                    Manage Cancellations
+                </a>
+
+                <a href="admin-stays.html"
+                   class="block px-4 py-3 rounded-lg hover:bg-blue-800">
+                    Manage Stays
+                </a>
+
+                <a href="admin-users.html"
+                   class="block px-4 py-3 rounded-lg hover:bg-blue-800">
+                    Manage Users
+                </a>
+
+                
+                <a href="admin-support.html"
+                   class="block px-4 py-3 rounded-lg hover:bg-blue-800">
+                    Manage Support
+                </a>
+
+<a href="home.html"
+                   class="block px-4 py-3 rounded-lg hover:bg-blue-800">
+                    View Website
+                </a>
+
+                <a href="admin-login.html"
+                   class="block px-4 py-3 rounded-lg hover:bg-red-700 mt-10">
+                    Logout
+                </a>
+
+            </nav>
+
+        </aside>
+        <main class="flex-1 p-6 md:p-10">
+
+            <div class="flex flex-col md:flex-row justify-between md:items-center gap-4 mb-8">
+
+                <div>
+                    <h2 class="text-3xl font-bold text-blue-950">
+                        Dashboard
+                    </h2>
+
+                    <p class="text-gray-500 mt-1">
+                        Welcome back, Admin!
+                    </p>
+                </div>
+
+                <div class="bg-white px-5 py-3 rounded-lg shadow-sm">
+                    <p class="text-sm text-gray-500">Administrator</p>
+                    <p class="font-semibold text-blue-950">Admin User</p>
+                </div>
+
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6 mb-10">
+
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <p class="text-gray-500">Total Bookings</p>
+                    <h3 class="text-3xl font-bold text-blue-950 mt-3">248</h3>
+                    <p class="text-green-600 text-sm mt-2">All reservations</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <p class="text-gray-500">Total Users</p>
+                    <h3 class="text-3xl font-bold text-blue-950 mt-3">156</h3>
+                    <p class="text-green-600 text-sm mt-2">Registered users</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <p class="text-gray-500">Available Stays</p>
+                    <h3 class="text-3xl font-bold text-blue-950 mt-3">32</h3>
+                    <p class="text-green-600 text-sm mt-2">Listed properties</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <p class="text-gray-500">Total Revenue</p>
+                    <h3 class="text-3xl font-bold text-blue-950 mt-3">₹2.4L</h3>
+                    <p class="text-green-600 text-sm mt-2">Sample revenue</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <p class="text-gray-500">Cancellation Requests</p>
+                    <h3 class="text-3xl font-bold text-blue-950 mt-3">24</h3>
+                    <p class="text-yellow-600 text-sm mt-2">8 Pending Review</p>
+
+                    <a href="admin-cancellations.html"
+                       class="text-blue-700 text-sm font-semibold hover:underline mt-3 inline-block">
+                        Manage Requests
+                    </a>
+                </div>
+
+            </div>
+            <div class="bg-white rounded-xl shadow-sm p-6">
+
+                <div class="flex flex-col sm:flex-row justify-between gap-3 mb-6">
+
+                    <h3 class="text-xl font-bold text-blue-950">
+                        Recent Bookings
+                    </h3>
+
+                    <a href="admin-bookings.html"
+                       class="text-blue-700 font-semibold hover:underline">
+                        View All
+                    </a>
+
+                </div>
+
+                <div class="overflow-x-auto">
+
+                    <table class="w-full text-left min-w-[700px]">
+
+                        <thead>
+                            <tr class="border-b text-gray-500 text-sm">
+                                <th class="py-3">Booking ID</th>
+                                <th class="py-3">Customer</th>
+                                <th class="py-3">Property</th>
+                                <th class="py-3">Amount</th>
+                                <th class="py-3">Status</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr class="border-b">
+                                <td class="py-4">#TN101</td>
+                                <td class="py-4">Arun Kumar</td>
+                                <td class="py-4">Mist Valley Cottage</td>
+                                <td class="py-4">₹7,000</td>
+                                <td class="py-4">
+                                    <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm">
+                                        Confirmed
+                                    </span>
+                                </td>
+                            </tr>
+
+                            <tr class="border-b">
+                                <td class="py-4">#TN102</td>
+                                <td class="py-4">Anjali Nair</td>
+                                <td class="py-4">Backwater Retreat</td>
+                                <td class="py-4">₹5,500</td>
+                                <td class="py-4">
+                                    <span class="bg-yellow-100 text-yellow-700 px-3 py-1 rounded-full text-sm">
+                                        Pending
+                                    </span>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td class="py-4">#TN103</td>
+                                <td class="py-4">Rahul Das</td>
+                                <td class="py-4">Hill View Resort</td>
+                                <td class="py-4">₹8,200</td>
+                                <td class="py-4">
+                                    <span class="bg-red-100 text-red-700 px-3 py-1 rounded-full text-sm">
+                                        Cancelled
+                                    </span>
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+           
+            <div class="bg-blue-50 border border-blue-100 rounded-xl p-6 mt-8">
+
+                <h3 class="font-bold text-blue-950 text-lg">
+                    Cancellation Management
+                </h3>
+
+                <p class="text-gray-600 mt-2 mb-4">
+                    Review customer cancellation requests and update their status.
+                </p>
+
+                <a href="admin-cancellations.html"
+                   class="inline-block bg-blue-700 text-white px-5 py-3 rounded-lg hover:bg-blue-800">
+                    Open Cancellation Management
+                </a>
+
+            </div>
+
+        </main>
+
+    </div>
+
+</body>
+</html>

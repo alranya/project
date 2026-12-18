@@ -1,0 +1,228 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Users | TripNest Kerala</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-gray-100">
+
+    <div class="flex min-h-screen">
+
+      
+        <aside class="w-64 bg-blue-950 text-white p-6 hidden md:block">
+
+            <h1 class="text-2xl font-bold mb-10">
+                TripNest <span class="text-blue-400">Kerala</span>
+            </h1>
+
+            <nav class="space-y-3">
+
+                <a href="admin-dashboard.html"
+                   class="block px-4 py-3 rounded-lg hover:bg-blue-800">
+                    Dashboard
+                </a>
+
+                <a href="admin-bookings.html"
+                   class="block px-4 py-3 rounded-lg hover:bg-blue-800">
+                    Manage Bookings
+                </a>
+
+                <a href="admin-cancellations.html"
+                   class="block px-4 py-3 rounded-lg hover:bg-blue-800">
+                    Manage Cancellations
+                </a>
+
+                <a href="admin-stays.html"
+                   class="block px-4 py-3 rounded-lg hover:bg-blue-800">
+                    Manage Stays
+                </a>
+
+                <a href="admin-users.html"
+                   class="block bg-blue-800 px-4 py-3 rounded-lg">
+                    Manage Users
+                </a>
+
+                
+                <a href="admin-support.html"
+                   class="block px-4 py-3 rounded-lg hover:bg-blue-800">
+                    Manage Support
+                </a>
+
+<a href="home.html"
+                   class="block px-4 py-3 rounded-lg hover:bg-blue-800">
+                    View Website
+                </a>
+
+                <a href="admin-login.html"
+                   class="block px-4 py-3 rounded-lg hover:bg-red-700 mt-10">
+                    Logout
+                </a>
+
+            </nav>
+
+        </aside>
+        <main class="flex-1 p-6 md:p-10">
+
+            <div class="mb-8">
+
+                <h2 class="text-3xl font-bold text-blue-950">
+                    Manage Users
+                </h2>
+
+                <p class="text-gray-500 mt-2">
+                    View and manage registered TripNest customers.
+                </p>
+
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-8">
+
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <p class="text-gray-500">Total Users</p>
+                    <h3 class="text-3xl font-bold text-blue-950 mt-2">156</h3>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <p class="text-gray-500">Active Users</p>
+                    <h3 class="text-3xl font-bold text-green-600 mt-2">142</h3>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <p class="text-gray-500">New Users</p>
+                    <h3 class="text-3xl font-bold text-blue-600 mt-2">14</h3>
+                </div>
+
+            </div>
+
+            <div class="bg-white p-5 rounded-xl shadow-sm mb-6">
+
+                <div class="flex flex-col sm:flex-row gap-4">
+
+                    <input
+                        type="text"
+                        placeholder="Search by name or email..."
+                        class="flex-1 border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500">
+
+                    <button class="bg-blue-700 text-white px-6 py-3 rounded-lg hover:bg-blue-800">
+                        Search
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="bg-white p-6 rounded-xl shadow-sm">
+
+                <h3 class="text-xl font-bold text-blue-950 mb-6">
+                    Registered Users
+                </h3>
+
+                <div class="overflow-x-auto">
+
+                    <table class="w-full text-left min-w-[750px]">
+
+                        <thead>
+                            <tr class="border-b text-gray-500 text-sm">
+                                <th class="py-4">User ID</th>
+                                <th class="py-4">Full Name</th>
+                                <th class="py-4">Email Address</th>
+                                <th class="py-4">Phone Number</th>
+                                <th class="py-4">Joined Date</th>
+                                <th class="py-4">Status</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr class="border-b">
+                                <td class="py-4">U001</td>
+                                <td class="py-4 font-medium">Arun Kumar</td>
+                                <td class="py-4">arun@gmail.com</td>
+                                <td class="py-4">9876543210</td>
+                                <td class="py-4">10 Nov 2026</td>
+
+                                <td class="py-4">
+                                    <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm">
+                                        Active
+                                    </span>
+                                </td>
+                            </tr>
+
+                            <tr class="border-b">
+                                <td class="py-4">U002</td>
+                                <td class="py-4 font-medium">Anjali Nair</td>
+                                <td class="py-4">anjali@gmail.com</td>
+                                <td class="py-4">9876501234</td>
+                                <td class="py-4">12 Nov 2026</td>
+
+                                <td class="py-4">
+                                    <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm">
+                                        Active
+                                    </span>
+                                </td>
+                            </tr>
+
+                            <tr class="border-b">
+                                <td class="py-4">U003</td>
+                                <td class="py-4 font-medium">Rahul Das</td>
+                                <td class="py-4">rahul@gmail.com</td>
+                                <td class="py-4">9876512340</td>
+                                <td class="py-4">15 Nov 2026</td>
+
+                                <td class="py-4">
+                                    <span class="bg-red-100 text-red-700 px-3 py-1 rounded-full text-sm">
+                                        Inactive
+                                    </span>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td class="py-4">U004</td>
+                                <td class="py-4 font-medium">Meera Joseph</td>
+                                <td class="py-4">meera@gmail.com</td>
+                                <td class="py-4">9876523450</td>
+                                <td class="py-4">18 Nov 2026</td>
+
+                                <td class="py-4">
+                                    <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm">
+                                        Active
+                                    </span>
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+         
+            <div class="bg-blue-50 border border-blue-100 rounded-xl p-6 mt-8">
+
+                <h3 class="text-lg font-bold text-blue-950">
+                    Cancellation Management
+                </h3>
+
+                <p class="text-gray-600 mt-2 mb-4">
+                    Visit the cancellation management section to review
+                    customer cancellation requests.
+                </p>
+
+                <a href="admin-cancellations.html"
+                   class="inline-block bg-blue-700 text-white px-5 py-3 rounded-lg hover:bg-blue-800">
+                    Manage Cancellations
+                </a>
+
+            </div>
+
+        </main>
+
+    </div>
+
+</body>
+</html>

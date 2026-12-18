@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login | TripNest Kerala</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-gray-100 min-h-screen flex items-center justify-center">
+
+    <div class="bg-white w-full max-w-md p-8 rounded-2xl shadow-lg">
+
+        <div class="text-center mb-8">
+            <h1 class="text-3xl font-bold text-blue-950">
+                TripNest <span class="text-blue-600">Kerala</span>
+            </h1>
+            <p class="text-gray-500 mt-2">Admin Panel</p>
+        </div>
+
+        <h2 class="text-2xl font-bold text-gray-800 mb-2">
+            Admin Login
+        </h2>
+
+        <p class="text-gray-500 mb-6">
+            Sign in to manage your website.
+        </p>
+
+        <form action="admin-dashboard.html">
+
+            <div class="mb-5">
+                <label class="block text-gray-700 font-medium mb-2">
+                    Email Address
+                </label>
+
+                <input
+                    type="email"
+                    placeholder="Enter admin email"
+                    required
+                    class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500">
+            </div>
+
+            <div class="mb-6">
+                <label class="block text-gray-700 font-medium mb-2">
+                    Password
+                </label>
+
+                <input
+                    type="password"
+                    placeholder="Enter password"
+                    required
+                    class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500">
+            </div>
+
+            <button
+                type="submit"
+                class="w-full bg-blue-700 text-white py-3 rounded-lg font-semibold hover:bg-blue-800">
+                Login to Dashboard
+            </button>
+
+        </form>
+
+        <p class="text-center text-gray-400 text-sm mt-8">
+            © 2026 TripNest Kerala. Admin Panel.
+        </p>
+
+    </div>
+
+</body>
+</html>

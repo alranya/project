@@ -1,0 +1,282 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Stays | TripNest Kerala</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-gray-100">
+
+    <div class="flex min-h-screen">
+
+        <aside class="w-64 bg-blue-950 text-white p-6 hidden md:block">
+
+            <h1 class="text-2xl font-bold mb-10">
+                TripNest <span class="text-blue-400">Kerala</span>
+            </h1>
+
+            <nav class="space-y-3">
+
+                <a href="admin-dashboard.html"
+                   class="block px-4 py-3 rounded-lg hover:bg-blue-800">
+                    Dashboard
+                </a>
+
+                <a href="admin-bookings.html"
+                   class="block px-4 py-3 rounded-lg hover:bg-blue-800">
+                    Manage Bookings
+                </a>
+
+                <a href="admin-cancellations.html"
+                   class="block px-4 py-3 rounded-lg hover:bg-blue-800">
+                    Manage Cancellations
+                </a>
+
+                <a href="admin-stays.html"
+                   class="block bg-blue-800 px-4 py-3 rounded-lg">
+                    Manage Stays
+                </a>
+
+                <a href="admin-users.html"
+                   class="block px-4 py-3 rounded-lg hover:bg-blue-800">
+                    Manage Users
+                </a>
+
+                
+                <a href="admin-support.html"
+                   class="block px-4 py-3 rounded-lg hover:bg-blue-800">
+                    Manage Support
+                </a>
+
+<a href="home.html"
+                   class="block px-4 py-3 rounded-lg hover:bg-blue-800">
+                    View Website
+                </a>
+
+                <a href="admin-login.html"
+                   class="block px-4 py-3 rounded-lg hover:bg-red-700 mt-10">
+                    Logout
+                </a>
+
+            </nav>
+
+        </aside>
+        <main class="flex-1 p-6 md:p-10">
+
+            <div class="flex flex-col sm:flex-row justify-between sm:items-center gap-4 mb-8">
+
+                <div>
+                    <h2 class="text-3xl font-bold text-blue-950">
+                        Manage Stays
+                    </h2>
+
+                    <p class="text-gray-500 mt-2">
+                        Manage accommodation listings on TripNest Kerala.
+                    </p>
+                </div>
+
+                <a href="#add-stay"
+                   class="bg-blue-700 text-white px-6 py-3 rounded-lg text-center hover:bg-blue-800">
+                    + Add New Stay
+                </a>
+
+            </div>
+            <div class="bg-white p-5 rounded-xl shadow-sm mb-6">
+
+                <div class="flex flex-col sm:flex-row gap-4">
+
+                    <input
+                        type="text"
+                        placeholder="Search property name or location..."
+                        class="flex-1 border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500">
+
+                    <button class="bg-blue-700 text-white px-6 py-3 rounded-lg hover:bg-blue-800">
+                        Search
+                    </button>
+
+                </div>
+
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm mb-10">
+
+                <h3 class="text-xl font-bold text-blue-950 mb-6">
+                    All Accommodation Listings
+                </h3>
+
+                <div class="overflow-x-auto">
+
+                    <table class="w-full text-left min-w-[750px]">
+
+                        <thead>
+                            <tr class="border-b text-gray-500 text-sm">
+                                <th class="py-4">Property</th>
+                                <th class="py-4">Location</th>
+                                <th class="py-4">Price / Night</th>
+                                <th class="py-4">Status</th>
+                                <th class="py-4">Actions</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr class="border-b">
+                                <td class="py-4 font-medium">Mist Valley Cottage</td>
+                                <td class="py-4">Munnar</td>
+                                <td class="py-4">₹3,200</td>
+
+                                <td class="py-4">
+                                    <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm">
+                                        Active
+                                    </span>
+                                </td>
+
+                                <td class="py-4 space-x-3">
+                                    <a href="#add-stay"
+                                       class="text-blue-700 font-semibold hover:underline">
+                                        Edit
+                                    </a>
+
+                                    <button class="text-red-600 font-semibold">
+                                        Delete
+                                    </button>
+                                </td>
+                            </tr>
+
+                            <tr class="border-b">
+                                <td class="py-4 font-medium">Backwater Retreat</td>
+                                <td class="py-4">Alappuzha</td>
+                                <td class="py-4">₹2,750</td>
+
+                                <td class="py-4">
+                                    <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm">
+                                        Active
+                                    </span>
+                                </td>
+
+                                <td class="py-4 space-x-3">
+                                    <a href="#add-stay"
+                                       class="text-blue-700 font-semibold hover:underline">
+                                        Edit
+                                    </a>
+
+                                    <button class="text-red-600 font-semibold">
+                                        Delete
+                                    </button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td class="py-4 font-medium">Hill View Resort</td>
+                                <td class="py-4">Wayanad</td>
+                                <td class="py-4">₹4,100</td>
+
+                                <td class="py-4">
+                                    <span class="bg-gray-100 text-gray-600 px-3 py-1 rounded-full text-sm">
+                                        Inactive
+                                    </span>
+                                </td>
+
+                                <td class="py-4 space-x-3">
+                                    <a href="#add-stay"
+                                       class="text-blue-700 font-semibold hover:underline">
+                                        Edit
+                                    </a>
+
+                                    <button class="text-red-600 font-semibold">
+                                        Delete
+                                    </button>
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+            <div id="add-stay" class="bg-white p-6 rounded-xl shadow-sm">
+
+                <h3 class="text-xl font-bold text-blue-950 mb-2">
+                    Add New Stay
+                </h3>
+
+                <p class="text-gray-500 mb-6">
+                    Enter the accommodation details below.
+                </p>
+
+                <form action="admin-stays.html">
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+
+                        <div>
+                            <label class="block text-gray-700 font-medium mb-2">
+                                Property Name
+                            </label>
+
+                            <input type="text" name="propertyName"
+                                placeholder="Enter property name" required
+                                class="w-full border border-gray-300 rounded-lg px-4 py-3">
+                        </div>
+
+                        <div>
+                            <label class="block text-gray-700 font-medium mb-2">
+                                Location
+                            </label>
+
+                            <input type="text" name="location"
+                                placeholder="Enter location" required
+                                class="w-full border border-gray-300 rounded-lg px-4 py-3">
+                        </div>
+
+                        <div>
+                            <label class="block text-gray-700 font-medium mb-2">
+                                Price Per Night
+                            </label>
+
+                            <input type="number" name="price"
+                                placeholder="Enter price" required
+                                class="w-full border border-gray-300 rounded-lg px-4 py-3">
+                        </div>
+
+                        <div>
+                            <label class="block text-gray-700 font-medium mb-2">
+                                Property Image URL
+                            </label>
+
+                            <input type="url" name="image"
+                                placeholder="Enter image URL"
+                                class="w-full border border-gray-300 rounded-lg px-4 py-3">
+                        </div>
+
+                        <div class="md:col-span-2">
+                            <label class="block text-gray-700 font-medium mb-2">
+                                Description
+                            </label>
+
+                            <textarea name="description" rows="4"
+                                placeholder="Describe the accommodation"
+                                class="w-full border border-gray-300 rounded-lg px-4 py-3"></textarea>
+                        </div>
+
+                    </div>
+
+                    <button type="submit"
+                        class="bg-blue-700 text-white px-8 py-3 rounded-lg mt-6 hover:bg-blue-800">
+                        Add Stay
+                    </button>
+
+                </form>
+
+            </div>
+
+        </main>
+
+    </div>
+
+</body>
+</html>
